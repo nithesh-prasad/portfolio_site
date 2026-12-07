@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nithesh Prasad T V S — Senior Video Editor & Motion Graphics Artist</title>
+<meta name="description" content="Senior video editor and motion graphics artist. 30M+ views across edits for Google, OpenAI, Zoho, Zerodha and 20+ brands.">
+<meta property="og:title" content="Nithesh Prasad T V S — Edits that get watched.">
+<meta property="og:description" content="Senior video editor & motion graphics artist. 30M+ views across 20+ brands.">
+<meta property="og:image" content="assets/lumio-aura5.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#141414; --panel:#1c1c1c; --panel-2:#222; --line:#2c2c2c;
+    --text:#f2f2f2; --muted:#a3a3a3; --accent:#6ee645; --accent-ink:#0d1a07;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Archivo,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem}
+  .display{font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:.95}
+
+  /* Nav */
+  header{position:sticky;top:0;z-index:10;background:rgba(20,20,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .logo{font-weight:900;letter-spacing:.06em;font-size:.9rem;text-decoration:none}
+  nav a{margin-left:28px;text-decoration:none;color:var(--muted);transition:color .2s}
+  nav a:hover{color:var(--accent)}
+
+  /* Hero */
+  .hero{padding:88px 0 56px}
+  .hero .mono{color:var(--accent)}
+  .hero h1{font-size:clamp(3rem,9vw,6.4rem);margin:18px 0 28px}
+  .hero h1 span{color:var(--accent)}
+  .hero p{max-width:620px;color:#cfcfcf;font-size:1.1rem}
+
+  .stats{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:48px}
+  .stat{background:var(--panel);border:1px solid var(--line);padding:26px;border-radius:4px;display:flex;flex-direction:column;justify-content:flex-end}
+  .stat b{font-weight:900;font-size:clamp(2.4rem,5vw,3.4rem);line-height:1}
+  .stat small{color:var(--muted);margin-top:8px;font-size:.9rem}
+  .stat.big{background:var(--accent);color:var(--accent-ink);border:0;min-height:260px}
+  .stat.big b{font-size:clamp(4.5rem,13vw,9rem)}
+  .stat.big small{color:var(--accent-ink);font-weight:600}
+  .stat-col{display:grid;gap:16px}
+
+  /* Brands */
+  .brands{padding:56px 0 24px}
+  .brands .mono{color:var(--muted);margin-bottom:18px}
+  .brand-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+  .brand{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:26px 10px;text-align:center;font-weight:700;font-size:1.05rem}
+  .brand small{display:block;color:var(--muted);font-weight:400;font-size:.75rem;margin-top:6px}
+
+  /* Sections */
+  section.block{padding:72px 0 24px}
+  .sec-head h2{font-size:clamp(2.2rem,5vw,3.2rem)}
+  .sec-head p{color:var(--muted);margin-top:8px}
+
+  /* Long-form */
+  .films{margin-top:36px;display:grid;gap:22px}
+  .film{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:4px;transition:border-color .2s}
+  .film:hover{border-color:var(--accent)}
+  .film .thumb{overflow:hidden;border-radius:3px;aspect-ratio:16/9;background:#000}
+  .film .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .film:hover .thumb img{transform:scale(1.04)}
+  .film .mono{color:var(--accent)}
+  .film h3{font-size:1.55rem;line-height:1.2;margin:10px 0 12px;font-weight:700}
+  .pill{display:inline-block;background:var(--text);color:#111;font-size:.74rem;font-weight:600;padding:4px 10px;border-radius:99px}
+  .pill.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .film p{color:#c4c4c4;margin:14px 0 16px}
+  .watch{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+  .film:hover .watch{color:var(--accent)}
+
+  /* Short-form */
+  .shorts{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .short{text-decoration:none;display:block}
+  .short .thumb{overflow:hidden;border-radius:4px;aspect-ratio:489/862;background:#000;border:1px solid var(--line);transition:border-color .2s}
+  .short:hover .thumb{border-color:var(--accent)}
+  .short img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .short:hover img{transform:scale(1.04)}
+  .short .mono{color:var(--muted);margin:16px 0 6px}
+  .short h3{font-size:1.05rem;font-weight:600}
+
+  /* Toolkit */
+  .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .tools span{background:var(--panel-2);border:1px solid var(--line);padding:8px 14px;border-radius:4px;font-size:.88rem}
+
+  /* Contact */
+  footer{margin-top:96px;background:#262626;padding:88px 0 96px}
+  footer h2{font-size:clamp(3rem,8vw,5.2rem)}
+  .contact-links{display:flex;flex-wrap:wrap;gap:16px 40px;margin-top:30px;font-weight:600;font-size:1.05rem}
+  .contact-links a{text-underline-offset:5px}
+  .contact-links a:hover{color:var(--accent)}
+  .copy{color:#777;font-size:.8rem;margin-top:56px}
+
+  @media (max-width:860px){
+    .film{grid-template-columns:1fr;gap:18px}
+    .brand-grid{grid-template-columns:repeat(3,1fr)}
+    .stats{grid-template-columns:1fr}
+    .stat.big{min-height:200px}
+  }
+  @media (max-width:640px){
+    nav a{margin-left:12px}
+    .logo{font-size:.78rem}
+    header .mono{font-size:.64rem;letter-spacing:.08em}
+    .shorts{grid-template-columns:1fr;max-width:380px;margin-left:auto;margin-right:auto}
+    .brand-grid{grid-template-columns:repeat(2,1fr)}
+    .hero{padding-top:56px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">NITHESH PRASAD T V S</a>
+    <nav class="mono">
+      <a href="#work">Work</a><a href="#brands">Brands</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="mono">Senior Video Editor · Motion Graphics Artist</div>
+      <h1 class="display">Edits that get<br><span>watched.</span></h1>
+      <p>Hi, I'm Nithesh — I turn raw frames into stories people can't scroll past. I've cut for Google, OpenAI and Zoho: 30M+ views and counting. Next up: making AI my sharpest assistant editor.</p>
+
+      <div class="stats">
+        <div class="stat big"><b>30M+</b><small>total views generated across my edits</small></div>
+        <div class="stat-col">
+          <div class="stat"><b>20+</b><small>brands edited for</small></div>
+          <div class="stat"><b>140K</b><small>followers gained for one creator</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="brands" id="brands">
+    <div class="wrap">
+      <div class="mono">Brands I've edited for</div>
+      <div class="brand-grid">
+        <div class="brand">Google</div>
+        <div class="brand">OpenAI</div>
+        <div class="brand">blinkit<small>Blinkit</small></div>
+        <div class="brand">Zoho</div>
+        <div class="brand">Vi<small>Vodafone Idea</small></div>
+        <div class="brand">Zerodha</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="display">Long-form</h2>
+        <p>Launch films and explainers for brands.</p>
+      </div>
+
+      <div class="films">
+        <a class="film" href="https://www.youtube.com/watch?v=X2QHRhWtY-I" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/lumio-aura5.jpg" alt="Lumio Aura 5 launch film thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Lumio</div>
+            <h3>Lumio Aura 5 — HiFi Sound, Bar None</h3>
+            <span class="pill">229K+ views · edited end to end</span>
+            <p>A nine-minute launch film for Lumio's Aura 5 speakers. I took it from raw footage to final cut — pacing, motion graphics, grade and sound — so the product's audio story lands on screen.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/wg8AS26vp3o" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/zoho-website.jpg" alt="No One Wants a Website thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zoho · Builders Central</div>
+            <h3>No One Wants a Website — Build This Instead</h3>
+            <span class="pill">139K+ views</span>
+            <p>An eight-minute explainer for Zoho Creator on why businesses want customers, not websites — paced so a business argument plays like a story.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/AIrL5JW-05M" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/finshots-honest.jpg" alt="The Punishment for Being an Honest Indian thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zerodha · Finshots TV</div>
+            <h3>The Punishment for Being an Honest Indian</h3>
+            <span class="pill">42K+ views · selected segments</span>
+            <p>A twelve-minute Finshots TV explainer on how India's honest taxpayers carry the load. I edited selected segments of the video.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/gO_5k6-s1Pg" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/finshots-developed.jpg" alt="Why India Will Never Become Developed thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zerodha · Finshots TV</div>
+            <h3>Why India Will Never Become Developed</h3>
+            <span class="pill">27K+ views · selected segments</span>
+            <p>A ten-minute Finshots TV explainer on the warning signs holding India's growth back. I edited selected segments of the video.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/YygC2BsIsI8" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/finshots-car.jpg" alt="Your 13 Lakh Car Actually Costs 21 Lakhs thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zerodha · Finshots TV</div>
+            <h3>Your ₹13 Lakh Car Actually Costs ₹21 Lakhs</h3>
+            <span class="pill">21K+ views · intro and later segments</span>
+            <p>A ten-minute Finshots TV breakdown of the real cost of owning a car. I edited the intro and several later segments.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/K8dOvHGdsuM" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/atlys-trip.jpg" alt="Before You Plan Any International Trip in 2026 thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Atlys</div>
+            <h3>Before You Plan Any International Trip in 2026, Watch This</h3>
+            <span class="pill">13K+ views</span>
+            <p>A travel explainer for Atlys that turns visa and entry rules into a clear, quick-moving watch.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/yaJAMagc_sE" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/zoho-loops.jpg" alt="I Stopped Prompting Claude Code thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zoho · Builders Central</div>
+            <h3>I Stopped Prompting Claude Code. Now Loops Do It for Me</h3>
+            <span class="pill">10K+ views</span>
+            <p>A ten-minute explainer on loop engineering for AI coding agents, edited so a technical walkthrough stays easy to follow.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://www.youtube.com/watch?v=BdfTddXYhT0&amp;t=10s" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/finshots-civic.jpg" alt="The Real Cost of Civic Sense in India thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zerodha · Finshots TV</div>
+            <h3>The Real Cost of Civic Sense in India</h3>
+            <span class="pill">10K+ views · intro and later segments</span>
+            <p>A twelve-minute Finshots TV explainer. I edited the intro and several later segments, setting the hook and the pace for the story.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://www.youtube.com/watch?v=NVPWYTZZpnI&amp;t=130s" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/zoho-saas.jpg" alt="SaaS is Dead thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zoho · Builders Central</div>
+            <h3>SaaS is Dead. Build This Instead</h3>
+            <span class="pill">9.8K+ views</span>
+            <p>An eight-minute explainer for Zoho Creator's Builders Central. A dense argument about the future of software, cut to stay clear, fast and watchable from start to finish.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/k_L26TOSto4" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/atlys-thailand.jpg" alt="Thailand's Best Islands for 2026 thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Atlys</div>
+            <h3>Thailand's Best Islands for 2026</h3>
+            <span class="pill">5K+ views</span>
+            <p>A destination guide for Atlys, built on maps and motion graphics so viewers can compare islands at a glance.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://youtu.be/oeSPgvC5NQ8" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/atlys-berlin-prague.jpg" alt="Berlin or Prague thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Atlys</div>
+            <h3>Don't Make This Europe Trip Mistake — Berlin or Prague?</h3>
+            <span class="pill">4.3K+ views</span>
+            <p>A six-minute city-versus-city travel guide for Atlys that helps viewers pick between Berlin and Prague.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://www.youtube.com/watch?v=HxAALLEkPLU&amp;t=84s" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/lumio-neo.jpg" alt="Lumio TLDR Neo thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Lumio</div>
+            <h3>Chat With Your TV on WhatsApp? — Lumio TLDR Neo</h3>
+            <span class="pill">2.4K+ views</span>
+            <p>A four-minute product explainer for Neo, Lumio's AI agent that finds what to watch from a WhatsApp chat.</p>
+            <span class="watch">Watch on YouTube ↗</span>
+          </div>
+        </a>
+
+        <a class="film" href="https://drive.google.com/file/d/14FRpMpUxTNezPq7AD-aVl-w50SNPZv5x/view" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="thumb"><img src="assets/zoho-opensource.jpg" alt="Finding the Best Open Source Model thumbnail" loading="lazy"></div>
+          <div>
+            <div class="mono">Zoho · Builders Central</div>
+            <h3>Finding the Best Open Source Model</h3>
+            <span class="pill ghost">Unpublished cut</span>
+            <p>A thirteen-minute Builders Central explainer comparing open-source AI models, mixing cinematic B-roll with screen walkthroughs. This version has not been published.</p>
+            <span class="watch">Watch on Google Drive ↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="display">Short-form</h2>
+        <p>Reels that broke through.</p>
+      </div>
+      <div class="shorts">
+        <a class="short" href="https://www.youtube.com/shorts/mudH_kIPFFY" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/short-google.jpg" alt="Gupshup with Google reel — 22M+ views" loading="lazy"></div>
+          <div class="mono">Google India</div>
+          <h3>Gupshup with Google — Ep. 1: Matcha and More</h3>
+        </a>
+        <a class="short" href="https://www.instagram.com/reel/DR1bVgHE-IJ/" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/short-nora.jpg" alt="Respecting Dancers reel — 1.3M+ views" loading="lazy"></div>
+          <div class="mono">Ourselves Podcast</div>
+          <h3>Nora Fatehi — Respecting Dancers</h3>
+        </a>
+        <a class="short" href="https://www.instagram.com/reel/DZIEbgxuvPz/" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/short-vi.jpg" alt="Best Budget Wired Earphones reel — 373K+ views" loading="lazy"></div>
+          <div class="mono">Vodafone Idea · Vitamin Tech</div>
+          <h3>Best Budget Wired Earphones</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="mono" style="color:var(--muted)">Toolkit</div>
+      <div class="tools">
+        <span>Premiere Pro</span><span>After Effects</span><span>Photoshop</span><span>Higgsfield</span><span>Kling AI</span><span>Claude</span><span>Motion graphics</span><span>Kinetic typography</span><span>Color grading</span><span>Sound design</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2 class="display">Contact me</h2>
+    <div class="contact-links">
+      <a href="mailto:tvsnitheshprasad@gmail.com">tvsnitheshprasad@gmail.com</a>
+      <a href="tel:+919514805699">+91 95148 05699</a>
+      <a href="https://www.linkedin.com/in/nithesh-prasad-763888320/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="copy">© Nithesh Prasad T V S</div>
+  </div>
+</footer>
+
+</body>
+</html>
